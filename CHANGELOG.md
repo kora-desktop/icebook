@@ -1,3 +1,10 @@
+## [1.6.2](https://github.com/kora-desktop/icebook/compare/v1.6.1...v1.6.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update serde_json past RUSTSEC-2026-0649 and 0650 ([5e68e7b](https://github.com/kora-desktop/icebook/commit/5e68e7b993de71b0702a16a4a8b8935246554b27))
+
 ## [1.6.1](https://github.com/playtron-os/icebook/compare/v1.6.0...v1.6.1) (2026-11-02)
 
 
